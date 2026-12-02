@@ -1,0 +1,43 @@
+{
+  "name": "@pushello/node",
+  "version": "1.0.0",
+  "description": "Pushello for Node.js — send push notifications to iOS, Android, Windows and web browsers from your server",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pushello/node.git"
+  },
+  "homepage": "https://www.pushello.com/developers/",
+  "author": "Pushello",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "main": "./src/index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "publish:npm": "npm publish --access public",
+    "publish:repo": "node scripts/publishRepo.mjs"
+  },
+  "files": [
+    "src/*.js"
+  ],
+  "keywords": [
+    "pushello",
+    "push-notifications",
+    "push",
+    "notifications",
+    "apns",
+    "fcm",
+    "wns",
+    "web-push",
+    "server"
+  ],
+  "devDependencies": {
+    "@monorepool/root": "0.0.0",
+    "vitest": "catalog:"
+  }
+}
